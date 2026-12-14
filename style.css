@@ -1,0 +1,102 @@
+:root {
+  --bg: #faf7f2;
+  --ink: #1f1d1a;
+  --muted: #6b655c;
+  --accent: #c0563a;
+  --card: #ffffff;
+  --line: #e8e2d8;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+
+h1, h2, h3 { font-family: "Fraunces", Georgia, serif; line-height: 1.2; }
+
+.hero {
+  text-align: center;
+  padding: 5rem 1.5rem 3rem;
+}
+
+.portrait {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--card);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.hero h1 {
+  font-size: clamp(2.25rem, 6vw, 3.5rem);
+  margin-top: 1.5rem;
+}
+
+nav {
+  margin-top: 1.25rem;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 2px solid transparent;
+}
+
+nav a:hover { color: var(--accent); border-color: var(--accent); }
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+section {
+  padding: 3rem 0;
+  border-top: 1px solid var(--line);
+}
+
+section h2 {
+  font-size: 1.875rem;
+  margin-bottom: 1.25rem;
+  color: var(--accent);
+}
+
+section > p + p { margin-top: 1rem; }
+section > p + .cards { margin-top: 1.25rem; }
+
+.cards {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.cards li {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+
+.cards h3 { font-size: 1.2rem; margin-bottom: 0.35rem; }
+.cards p { color: var(--muted); font-size: 0.975rem; }
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.875rem;
+  padding: 3rem 1.5rem;
+}
